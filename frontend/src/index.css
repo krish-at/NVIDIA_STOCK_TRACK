@@ -1,0 +1,15 @@
+:root { font-family: system-ui, sans-serif; color: #e8e8e8; background: #111; }
+body { margin: 0; }
+main { max-width: 860px; margin: 0 auto; padding: 32px 20px; }
+h1 { margin: 0 0 4px; font-size: 1.1rem; font-weight: 600; color: #aaa; }
+.price { font-size: 3rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.up { color: #76b900; } .down { color: #e5484d; }
+.stats { display: flex; gap: 24px; margin: 12px 0; color: #aaa; font-variant-numeric: tabular-nums; }
+.stats b { color: #e8e8e8; font-weight: 600; }
+.meta { font-size: .85rem; color: #888; }
+.stale { background: #b7791f; color: #111; padding: 2px 8px; border-radius: 4px; font-weight: 600; margin-left: 8px; }
+.error { color: #e5484d; }
+.ranges { display: flex; gap: 8px; margin: 24px 0 12px; }
+.ranges button { background: #222; color: #ccc; border: 1px solid #333; border-radius: 6px; padding: 6px 14px; cursor: pointer; font: inherit; }
+.ranges button[aria-pressed="true"] { background: #76b900; color: #111; border-color: #76b900; }
+.ranges button:focus-visible { outline: 2px solid #76b900; outline-offset: 2px; }
